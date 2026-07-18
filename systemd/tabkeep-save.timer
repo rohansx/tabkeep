@@ -1,0 +1,9 @@
+[Unit]
+Description=tabkeep: periodic Konsole tab snapshot
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+
+[Install]
+WantedBy=timers.target

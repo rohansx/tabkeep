@@ -1,0 +1,6 @@
+[Unit]
+Description=tabkeep: snapshot Konsole tabs + agent sessions
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/tabkeep save --trigger timer --no-history
